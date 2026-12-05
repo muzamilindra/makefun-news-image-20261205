@@ -123,6 +123,8 @@ def main(out):
     d.rectangle([0, 136, S, 141], fill=RED)
     d.text((42, 20), "THE WORLD IN ONE IMAGE", font=font(BOLD, 20), fill=RED)
     d.text((42, 48), "SATURDAY 5 DECEMBER 2026", font=font(BOLD, 44), fill=PAPER)
+    d.text((42, 100), "six stories from six regions, and four more below", font=font(REG, 15),
+           fill=(140, 156, 180))
     d.text((S - 40, 34), "SIX STORIES", font=font(BOLD, 18), fill=DIM, anchor="ra")
     d.text((S - 40, 60), "ONE DAY, ONE PAGE", font=font(BOLD, 18), fill=DIM, anchor="ra")
     d.text((S - 40, 96), "all times local", font=font(REG, 14), fill=(112, 126, 150), anchor="ra")
