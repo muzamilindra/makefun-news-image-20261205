@@ -1,1 +1,4 @@
 out/
+run*/
+__pycache__/
+transcripts.tar.gz
